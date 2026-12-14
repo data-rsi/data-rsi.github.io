@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#CB4928" stroke-width="1.9">
+ <defs><ellipse id="loop" cx="24" cy="24" rx="10.6" ry="21.9"/></defs>
+ <use href="#loop"/><use href="#loop" transform="rotate(22.5 24 24)"/><use href="#loop" transform="rotate(45 24 24)"/><use href="#loop" transform="rotate(67.5 24 24)"/><use href="#loop" transform="rotate(90 24 24)"/><use href="#loop" transform="rotate(112.5 24 24)"/><use href="#loop" transform="rotate(135 24 24)"/><use href="#loop" transform="rotate(157.5 24 24)"/>
+</svg>
