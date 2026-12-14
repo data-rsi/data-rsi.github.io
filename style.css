@@ -79,8 +79,8 @@ h1{font-size:clamp(3.45rem,5.27vw,5.55rem);line-height:1.015;letter-spacing:-.05
 .dates .icon{color:var(--rust);width:.99em;height:.99em}
 .dates dl{margin:0;font-size:1rem;line-height:1.45;letter-spacing:-.013em}
 .dates dl>div{display:flex;gap:.7rem;align-items:baseline;justify-content:space-between;padding:1.02rem 0;border-bottom:1px solid #dfded7}
-.dates dd{font-weight:700;color:var(--navy);flex:none}
-.dates dl>div:last-child{border-bottom:0;padding-bottom:.35rem}
+.dates dd{font-weight:700;color:var(--navy);flex:none;max-width:100%}
+.dates dl>div:last-child{flex-wrap:wrap;row-gap:.25rem;border-bottom:0;padding-bottom:.35rem}
 .topic-layout,.schedule-layout{grid-template-columns: .83fr 1.45fr}
 .topic-intro{font-size:clamp(1.125rem,1.4vw,1.3rem);line-height:1.55;letter-spacing:-.015em}
 details{border-bottom:1px solid #d5d8d7}
@@ -173,8 +173,8 @@ body:has(dialog[open]){overflow:hidden}
   h1{font-size:clamp(2.95rem,5.78vw,3.58rem);margin:1.1rem 0 1.5rem}
   .landscape{background-position:56% center}
   .landscape:after{background:linear-gradient(90deg,#fff9edee 0%,#fff9ede5 32%,#fff9edda 46%,#fff9edaa 51%,transparent 61%)}
-  .event-info{font-size:1rem;gap:1rem}
-  .event-info span+span:before{margin-right:.45rem}
+  .event-info{font-size:1rem;flex-direction:column;align-items:flex-start;gap:.55rem}
+  .event-info span+span:before{display:none}
   .actions{gap:.8rem;margin-top:1.75rem}
   .btn{padding:.82rem 1.25rem;min-height:2.9rem}
   .split{grid-template-columns:1.44fr 1fr;gap:4%}
@@ -199,9 +199,8 @@ body:has(dialog[open]){overflow:hidden}
   h1{font-size:clamp(2.1rem,10.62vw,3.85rem);line-height:1.045;letter-spacing:-.052em;margin:1.12rem 0 1.38rem}
   .eyebrow{font-size:.835rem;gap:.68rem;letter-spacing:.13em}
   .eyebrow:before{width:2.2em}
-  .event-info{gap:.78rem;font-size:clamp(.9rem,3.85vw,1.125rem)}
+  .event-info{font-size:clamp(.9rem,3.85vw,1.125rem)}
   .event-info span{gap:.42rem}
-  .event-info span+span:before{margin-right:.29rem}
   .actions{margin-top:1.58rem;gap:1.1rem}
   .cfp-note{padding-left:1.1rem;margin:0;font-size:.94rem}
   .cfp-note span{font-size:.875rem}
