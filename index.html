@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Data Problems for Recursive Self-Improvement (Data-RSI) | ICLR 2027</title>
+  <meta name="description" content="Join Data-RSI at ICLR 2027 in San Francisco. A one-day workshop on training data, evaluation, reusable artifacts, and the costs of recursive self-improvement.">
+  <meta name="theme-color" content="#fffdf9">
+  <meta property="og:title" content="Data-RSI | ICLR 2027 Workshop">
+  <meta property="og:description" content="Navigating the Notion of Data in the Era of RSI · San Francisco, CA">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Fraunces_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/bay.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.3"/><path d="M7.5 3v4m9-4v4M3 10h18"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5.5 5.5 13 13m-13 0 13-13"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 20V12L3 7m9 5 9-5m-4.5 2.5-9-5"/></symbol>
+  <symbol id="pulse" viewBox="0 0 24 24"><path d="M2 12h5l3.5-9 4 18 3-9H22"/></symbol>
+</svg>
+<header class="masthead">
+  <div class="wrap navbar">
+    <a class="brand" href="#top" aria-label="Data-RSI home"><img src="assets/mark.svg" width="42" height="42" alt="">Data-RSI</a>
+    <button type="button" class="hamburger" aria-expanded="false" aria-label="Open navigation" aria-controls="navigation"><span></span><span></span></button>
+    <nav id="navigation" aria-label="Workshop">
+      <a href="#about">Overview</a>
+      <a href="#topics">Topics</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#submissions">Submissions</a>
+      <a href="#organizers">Organizers</a>
+      <a href="#contact" class="contact-link"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="hero">
+    <div class="landscape"></div>
+    <div class="wrap">
+      <p class="eyebrow">ICLR 2027 Workshop</p>
+      <h1>Data Problems for<br>Recursive<br>Self-Improvement</h1>
+      <div class="event-info">
+        <span><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>Date TBA</span>
+        <span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>San Francisco, CA</span>
+      </div>
+      <div class="actions">
+        <a href="#schedule" class="btn solid">View Schedule</a>
+        <div class="cfp-note"><strong>Call for Papers</strong> <span>Coming Soon</span></div>
+      </div>
+    </div>
+  </div>
+  <section id="about" class="wrap split section">
+    <div class="intro">
+      <h2>Overview</h2>
+      <p>As AI systems increasingly generate their own training signals, evaluations, and environments, the very notion of data is evolving. Beyond traditional datasets, skills, harnesses, rewards, environments, and trajectories are becoming fundamental units of learning and evaluation.</p>
+      <p class="central-question">When a system generates its own training signal, what should we curate, steer, and evaluate, and how?</p>
+      <p><strong>Data-RSI</strong> brings together researchers and practitioners to explore this question in the context of recursive self-improvement (RSI). The four interconnected themes are <strong>training</strong>, <strong>evaluation</strong>, <strong>emerging data artifacts</strong>, and <strong>diagnosis and costs</strong>.</p>
+      <p>Building on three successful editions of the DATA-FM workshop series at ICLR (2024–2026), Data-RSI connects established principles of data-centric AI with emerging challenges in self-improving systems. Through invited talks, contributed research, and moderated community roundtables, we aim to shape a shared research agenda and develop a joint position paper.</p>
+    </div>
+    <div class="overview-sidebar">
+      <aside class="dates" aria-labelledby="dates-heading">
+        <h3 id="dates-heading"><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>Important Dates</h3>
+        <dl>
+          <div><dt>Submission deadline</dt><dd>TBA</dd></div>
+          <div><dt>Author notification</dt><dd>TBA</dd></div>
+          <div><dt>Workshop date</dt><dd>TBA</dd></div>
+        </dl>
+      </aside>
+      <aside class="past-workshops" aria-labelledby="past-heading">
+        <h3 id="past-heading">Previous Editions</h3>
+        <ul>
+          <li><a href="https://data-fm-iclr2026.github.io/">DATA-FM 2026</a></li>
+          <li><a href="https://datafm.github.io/">DATA-FM 2025</a></li>
+          <li><a href="https://sites.google.com/view/dpfm-iclr24/home">DPFM 2024</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+  <section class="tint" id="topics">
+    <div class="wrap section topic-layout">
+      <div>
+        <h2>Discussion Topics</h2>
+        <p class="topic-intro">Each roundtable opens with a short keynote. We invite participants to bring examples, failure cases, and open questions from their own work.</p>
+      </div>
+      <div class="accordions topics">
+        <details>
+          <summary><svg class="icon" aria-hidden="true"><use href="#layers"/></svg>Training signals</summary>
+          <div class="answer">
+            <p>How do we decide which demonstrations, model critiques, and rewards to reuse for fine-tuning, distillation, or reinforcement learning?</p>
+            <p>How can fresh data from experiments, simulators, or people keep a model from reinforcing its own errors?</p>
+          </div>
+        </details>
+        <details>
+          <summary><svg class="icon" aria-hidden="true"><use href="#target"/></svg>Evaluation and benchmarks</summary>
+          <div class="answer">
+            <p>What independent tests can distinguish genuine capability gains from adaptation to a benchmark?</p>
+            <p>How can we audit generated tasks, reference answers, and judges for contamination, shortcuts, or reward hacking?</p>
+          </div>
+        </details>
+        <details>
+          <summary><svg class="icon" aria-hidden="true"><use href="#box"/></svg>Emerging data artifacts</summary>
+          <div class="answer">
+            <p>When an agent turns a successful run into a reusable skill, which parts of the trajectory and feedback should it keep?</p>
+            <p>How can we check that a memory, in-context example, or agent harness still helps when the model or task changes?</p>
+          </div>
+        </details>
+        <details>
+          <summary><svg class="icon" aria-hidden="true"><use href="#pulse"/></svg>Diagnosis and costs</summary>
+          <div class="answer">
+            <p>Which actions, tool outputs, and rewards do people need to trace a failed run back to its cause?</p>
+            <p>Under a fixed budget, what should we store, compress, or regenerate? How should we compare the gains from a data source with its compute, energy, and human costs?</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="speakers" class="wrap section people">
+    <h2>Invited Speakers</h2>
+    <div class="people-grid" id="keynotes">
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Vincent Sunn Chen, Snorkel AI" data-role="Invited speaker" data-bio="Vincent Sunn Chen is a Research Fellow and a member of Snorkel AI’s founding team. He develops evaluation and data systems that incorporate expert input and directs the Open Benchmarks Grants program for frontier agents.">
+          <img src="assets/people/vincent-sunn-chen.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Vincent Sunn Chen</strong><span>Snorkel AI</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Vincent Cohen-Addad, Google" data-role="Invited speaker" data-bio="Vincent Cohen-Addad studies algorithms, optimization, and efficient reasoning for foundation models at Google. His work spans clustering, retrieval, approximation algorithms, and AI-assisted mathematical and scientific discovery.">
+          <img src="assets/people/vincent-cohen-addad.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Vincent Cohen-Addad</strong><span>Google</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Tom Cunningham, METR" data-role="Invited speaker" data-bio="Tom Cunningham studies AI capabilities and evaluation at METR, including agent time horizons, benchmark analysis, and recursive self-improvement. He previously conducted economics research at OpenAI.">
+          <img src="assets/people/tom-cunningham.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Tom Cunningham</strong><span>METR</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Andrea Zanette, Carnegie Mellon University" data-role="Invited speaker" data-bio="Andrea Zanette is an Assistant Professor of Electrical and Computer Engineering at Carnegie Mellon University, with a courtesy appointment in Machine Learning. His research connects reinforcement learning theory with reasoning, alignment, and optimization in foundation models.">
+          <img src="assets/people/andrea-zanette.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Andrea Zanette</strong><span>Carnegie Mellon University</span>
+        </button>
+      </div>
+    <h2>Panel Hosts</h2>
+    <div class="people-grid" id="hosts">
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Sarah Cen, Carnegie Mellon University" data-role="Panel host" data-bio="Sarah Cen is an Assistant Professor in Electrical and Computer Engineering and Engineering and Public Policy at Carnegie Mellon University. She draws on machine learning and statistics to study how AI systems can be designed, evaluated, and governed.">
+          <img src="assets/people/sarah-cen.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Sarah Cen</strong><span>Carnegie Mellon University</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Jiafei Duan, National University of Singapore" data-role="Panel host" data-bio="Jiafei Duan directs the MAGIC Lab at the National University of Singapore, where he is a Presidential Young Professor. His research focuses on robot learning, embodied AI, and robotics foundation models for real-world deployment.">
+          <img src="assets/people/jiafei-duan.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Jiafei Duan</strong><span>National University of Singapore</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Aspen Hopkins, Ph.D., MIT" data-role="Panel host" data-bio="Aspen Hopkins studies AI supply chains and how interactions among models, datasets, and services shape system behavior. Her work uses model weights, activations, and traces to assess compatibility and guide updates. She earned her Ph.D. at MIT.">
+          <img src="assets/people/aspen-hopkins.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Aspen Hopkins</strong><span>Ph.D., MIT</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Koyena Pal, Northeastern University" data-role="Panel host" data-bio="Koyena Pal is a Ph.D. candidate at Northeastern University. She studies language model interpretability and the organization of model collections through model lakes, with applications in healthcare, cybersecurity, and education.">
+          <img src="assets/people/koyena-pal.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Koyena Pal</strong><span>Northeastern University</span>
+        </button>
+      </div>
+  </section>
+  <section id="schedule" class="tint">
+    <div class="wrap section schedule-layout">
+      <div class="program-head">
+        <h2>Schedule</h2>
+        <p>The program is tentative. All times are local to San Francisco. Each thematic session opens with a 25-minute keynote followed by a 35-minute moderated roundtable.</p>
+      </div>
+      <div class="program">
+        <table>
+          <caption class="sr-only">Tentative program in San Francisco local time</caption>
+          <thead><tr><th scope="col">Time (PT)</th><th scope="col">Session</th></tr></thead>
+          <tbody>
+            <tr><td>09:00–09:10</td><td>Opening remarks</td></tr>
+            <tr class="thematic"><td>09:10–10:10</td><td>Training signals<small>Keynote and roundtable</small></td></tr>
+            <tr class="thematic"><td>10:10–11:10</td><td>Evaluation and benchmarks<small>Keynote and roundtable</small></td></tr>
+            <tr><td>11:10–12:00</td><td>Poster session I &amp; coffee break</td></tr>
+            <tr><td>12:00–12:20</td><td>Contributed spotlights I<small>4 presentations, 5 minutes each</small></td></tr>
+            <tr><td>12:20–13:20</td><td>Lunch break</td></tr>
+            <tr class="thematic"><td>13:20–14:20</td><td>Emerging data artifacts<small>Keynote and roundtable</small></td></tr>
+            <tr class="thematic"><td>14:20–15:20</td><td>Diagnosis and costs<small>Keynote and roundtable</small></td></tr>
+            <tr><td>15:20–16:10</td><td>Poster session II &amp; coffee break</td></tr>
+            <tr><td>16:10–16:30</td><td>Contributed spotlights II<small>4 presentations, 5 minutes each</small></td></tr>
+            <tr><td>16:30–17:00</td><td>Community synthesis and closing remarks<small>Joint position paper discussion and awards</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section id="submissions" class="wrap section submissions" aria-labelledby="cfp-heading">
+    <h2 id="cfp-heading">Call for Papers and Blog Posts</h2>
+    <p>Coming Soon</p>
+  </section>
+  <section id="organizers" class="tint">
+    <div class="wrap section people">
+      <h2>Organizers</h2>
+      <div class="people-grid organizers">
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Ruoxi Jia, Virginia Tech" data-role="Organizer" data-bio="Ruoxi Jia is an Assistant Professor at Virginia Tech. Her research examines how data shapes the capabilities, efficiency, and trustworthiness of AI systems. She founded this workshop series and co-organized its first three editions." data-email="ruoxijia@vt.edu">
+          <img src="assets/people/ruoxi-jia.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Ruoxi Jia</strong><span>Virginia Tech</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Frederic Sala, University of Wisconsin–Madison" data-role="Organizer" data-bio="Frederic Sala is an Assistant Professor of Computer Sciences at the University of Wisconsin–Madison. He studies the foundations of data-driven systems, including weak supervision, data mixtures, and the evaluation of AI agents." data-email="fredsala@cs.wisc.edu">
+          <img src="assets/people/frederic-sala.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Frederic Sala</strong><span>University of Wisconsin–Madison</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Baharan Mirzasoleiman, UCLA" data-role="Organizer" data-bio="Baharan Mirzasoleiman is an Associate Professor of Computer Science at UCLA, where she leads the BigML research group. She develops data selection and optimization methods for efficient, reliable learning across pretraining, fine-tuning, and reinforcement learning." data-email="baharan@cs.ucla.edu">
+          <img src="assets/people/baharan-mirzasoleiman.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Baharan Mirzasoleiman</strong><span>UCLA</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Parshin Shojaee, Apple" data-role="Organizer" data-bio="Parshin Shojaee is a research scientist at Apple working on language model reasoning, adaptation, and scientific discovery. Her research includes LLM-SR for scientific equation discovery and LLM-SRBench for evaluating discovery systems." data-email="parshinshojaee@vt.edu">
+          <img src="assets/people/parshin-shojaee.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Parshin Shojaee</strong><span>Apple</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Jiakang (Daniel) Huang, University of British Columbia" data-role="Organizer" data-bio="Jiakang Huang is a computer science undergraduate at the University of British Columbia and a visiting researcher in UCLA’s BigML group. He studies efficient data and compute use in language model training, including the selection of agent trajectories." data-email="jhuang74@student.ubc.ca">
+          <img src="assets/people/jiakang-huang.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Jiakang (Daniel) Huang</strong><span>University of British Columbia</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Yifan Sun, University of Illinois Urbana-Champaign" data-role="Organizer" data-bio="Yifan Sun is a Ph.D. student in Computer Science at the University of Illinois Urbana-Champaign. He studies data-centric machine learning, reinforcement learning for language models, agents, and evaluation. His work includes adaptive training data selection and difficulty-aware benchmark design." data-email="yifan50@illinois.edu">
+          <img src="assets/people/yifan-sun.jpg" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Yifan Sun</strong><span>University of Illinois Urbana-Champaign</span>
+        </button>
+        <button type="button" class="person" aria-haspopup="dialog" aria-label="Biography of Feiyang Kang, Virginia Tech" data-role="Organizer" data-bio="Feiyang Kang is a Ph.D. student at Virginia Tech working on data-centric AI, foundation models, and agents. His research covers data valuation, training data mixtures, and automated data curation. He co-organized the 2024 and 2025 editions of this workshop series." data-email="fyk@vt.edu">
+          <img src="assets/people/feiyang-kang.webp" alt="" width="176" height="176" loading="lazy" decoding="async">
+          <strong>Feiyang Kang</strong><span>Virginia Tech</span>
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap footer-in">
+    <div><a class="brand" href="#top"><img src="assets/mark.svg" width="40" height="40" alt="">Data-RSI</a>
+      <p><a href="https://iclr.cc/Conferences/2027">ICLR 2027</a> · San Francisco, CA</p>
+    </div>
+    <div><h3>Contact</h3>
+      <p>For workshop and submission questions</p>
+      <a class="email" href="mailto:data-rsi-2027@googlegroups.com?subject=Data-RSI%20at%20ICLR%202027"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span>data-rsi-2027@googlegroups.com</span></a>
+    </div>
+    <div><h3>Previous Editions</h3>
+      <div class="editions">
+        <a href="https://data-fm-iclr2026.github.io/">DATA-FM 2026</a>
+        <a href="https://datafm.github.io/">DATA-FM 2025</a>
+        <a href="https://sites.google.com/view/dpfm-iclr24/home">DPFM 2024</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<dialog id="profile" aria-labelledby="profile-name">
+  <form method="dialog"><button class="close" aria-label="Close profile" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+  <img id="profile-image" width="144" height="144" alt="">
+  <p id="profile-role"></p>
+  <h2 id="profile-name"></h2>
+  <p id="profile-affiliation"></p>
+  <p id="profile-bio"></p>
+  <a class="email" id="profile-email"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span></span></a>
+</dialog>
+</body>
+</html>
